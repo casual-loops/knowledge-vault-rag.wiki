@@ -98,8 +98,6 @@ Completed:
 - Topic filtering
 - Deterministic retrieval tests
 
-## Current Milestone
-
 ### Phase 9: FastAPI Query Service
 
 Planned work:
@@ -112,8 +110,6 @@ Planned work:
 - Add API validation and error handling
 - Add automated endpoint tests
 - Preserve privacy policy through API responses
-
-## Future Milestones
 
 ### Phase 10: Grounded Answer Generation
 
