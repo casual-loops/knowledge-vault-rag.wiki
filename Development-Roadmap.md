@@ -6,7 +6,7 @@ This roadmap tracks the major implementation phases for Knowledge Vault RAG.
 
 The project is intentionally built in layers so storage, privacy, retrieval, and application behavior can be validated independently.
 
-## Completed Milestones
+## Milestones
 
 ### Phase 0: Vault Foundation
 
@@ -100,7 +100,7 @@ Completed:
 
 ### Phase 9: FastAPI Query Service
 
-Planned work:
+Completed:
 
 - Define query request and response models
 - Expose semantic retrieval through FastAPI
@@ -186,9 +186,3 @@ Each milestone should:
 5. Keep credentials outside source control.
 6. Include automated tests before merge.
 7. Update repository documentation and Wiki pages when behavior changes.
-
-## Current Position
-
-The project has completed the core storage, privacy, embedding, and semantic retrieval foundation.
-
-The next major step is exposing retrieval through FastAPI.
