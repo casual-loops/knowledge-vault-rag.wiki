@@ -51,6 +51,33 @@ Environment       |
        Future Answer Generation
 ```
 
+## Query Service
+
+A FastAPI service as the application boundary for semantic retrieval.
+
+The current request flow is:
+
+```text
+Client
+  |
+  v
+FastAPI
+  |
+  v
+Request validation
+  |
+  v
+Embedding provider
+  |
+  v
+Semantic retrieval
+  |
+  v
+PostgreSQL + pgvector
+  |
+  v
+Source-aware results
+
 ## Source of Truth
 
 The Markdown vault is canonical.
