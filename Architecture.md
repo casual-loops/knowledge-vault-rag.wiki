@@ -77,6 +77,7 @@ PostgreSQL + pgvector
   |
   v
 Source-aware results
+```
 
 ## Source of Truth
 
