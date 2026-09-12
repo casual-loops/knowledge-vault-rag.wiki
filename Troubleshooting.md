@@ -273,6 +273,59 @@ The expected final state before commit is:
 - no whitespace errors
 - only intentional files modified
 
+## FastAPI Service Does Not Start
+
+Confirm the Python virtual environment is active:
+
+`.\.venv\Scripts\Activate.ps1`
+
+Then start the service:
+
+`uvicorn knowledge_rag.api.main:app --reload`
+
+If Uvicorn cannot import the application, confirm the command is being run from the repository root.
+
+## Health Endpoint Returns 503
+
+A `503` response from `GET /health` means a required dependency is unavailable.
+
+The current health check validates PostgreSQL connectivity.
+
+Check:
+
+- PostgreSQL is running
+- The database host is reachable
+- The local `.env` contains the correct connection string
+- `pg_hba.conf` permits the client
+- PostgreSQL authentication succeeds
+
+The public API response intentionally does not expose the underlying connection error.
+
+## Query Endpoint Returns 422
+
+HTTP `422` indicates request validation failed.
+
+Check:
+
+- `query` is present
+- `query` is not empty
+- `top_k` is between `1` and `25`
+- Optional filters are not empty strings
+
+## Query Endpoint Returns 503
+
+HTTP `503` from `POST /query` indicates an operational failure in the query pipeline.
+
+Possible causes include:
+
+- Database connectivity failure
+- Embedding-provider failure
+- Retrieval failure
+
+The API intentionally returns a generic message rather than exposing database details, provider errors, note content, or internal exception text.
+
+Review application logs and dependency health locally for the underlying cause.
+
 ## Escalation Path
 
 If a problem is not explained here:
