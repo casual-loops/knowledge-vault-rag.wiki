@@ -31,6 +31,41 @@ Eligible chunks receive embeddings
   v
 Semantic retrieval uses pgvector
 ```
+## FastAPI Service
+
+During development, the FastAPI service can be started from the repository root with the Python virtual environment active:
+
+`uvicorn knowledge_rag.api.main:app --reload`
+
+The development service listens on:
+
+`http://127.0.0.1:8000`
+
+Interactive API documentation is available at:
+
+`http://127.0.0.1:8000/docs`
+
+### Health Check
+
+Use:
+
+`GET /health`
+
+Healthy service dependencies return HTTP `200`.
+
+Database dependency failures return HTTP `503`.
+
+### Query Service
+
+Semantic retrieval is exposed through:
+
+`POST /query`
+
+Invalid request bodies return HTTP `422`.
+
+Database, embedding-provider, or retrieval failures return HTTP `503` with sanitized error responses.
+
+Detailed request fields and response metadata are documented in the repository README and architecture documentation.
 
 ## Ingestion
 
