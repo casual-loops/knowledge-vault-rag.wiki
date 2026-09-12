@@ -78,6 +78,14 @@ PostgreSQL + pgvector
   v
 Source-aware results
 ```
+The API currently exposes:
+
+- `GET /health` for application and database dependency health
+- `POST /query` for semantic retrieval
+
+The query service supports bounded result counts and optional note-type and topic filtering.
+
+Detailed endpoint contracts remain in the repository documentation.
 
 ## Source of Truth
 
