@@ -113,7 +113,7 @@ Completed:
 
 ### Phase 10: Grounded Answer Generation
 
-Planned:
+Completed:
 
 - Build generation context from retrieved chunks
 - Enforce external-generation privacy rules
