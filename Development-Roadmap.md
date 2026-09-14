@@ -123,7 +123,7 @@ Completed:
 
 ### Phase 11: Hybrid Search
 
-Planned:
+Completed:
 
 - Add lexical search
 - Combine keyword and vector retrieval
